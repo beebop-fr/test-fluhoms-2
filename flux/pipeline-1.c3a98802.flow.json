@@ -1,0 +1,98 @@
+{
+  "components": {
+    "919a5f1b-f333-4818-a302-514b1d29696e": {
+      "component": "transform/t_display",
+      "componentVersion": "1.0.0",
+      "groupUuid": "c01fe906-eb62-481b-869f-4ae5de12b466",
+      "id": "919a5f1b-f333-4818-a302-514b1d29696e",
+      "inputSchema": {},
+      "outputColumnOrder": [],
+      "outputSchema": {},
+      "parameters": {
+        "_ui": {
+          "cell": {
+            "col": 1,
+            "row": 0
+          },
+          "label": "t_preview_1",
+          "position": {
+            "x": 368,
+            "y": 40
+          }
+        }
+      }
+    },
+    "a19c699b-b0e1-4c14-a8db-4204c44930b2": {
+      "component": "extract/e_file_input",
+      "componentVersion": "3.1.0",
+      "groupUuid": "c01fe906-eb62-481b-869f-4ae5de12b466",
+      "id": "a19c699b-b0e1-4c14-a8db-4204c44930b2",
+      "inputSchema": {},
+      "outputColumnOrder": [],
+      "outputSchema": {},
+      "parameters": {
+        "_ui": {
+          "cell": {
+            "col": 0,
+            "row": 0
+          },
+          "label": "e_file_source_1",
+          "position": {
+            "x": 16,
+            "y": 40
+          }
+        },
+        "connection_id": "574ed114-8925-4e36-8bc7-e82045c44212",
+        "decimal": ".",
+        "delimiter": ",",
+        "encoding": "auto",
+        "file_format": "csv",
+        "file_pattern": "*.csv",
+        "file_selection_mode": "pattern",
+        "header": true,
+        "iterate_stop_on_error": false,
+        "output_fields_mapping": [],
+        "processing_mode": "unified",
+        "quotechar": "\"",
+        "selected_files": [],
+        "skip_rows": 0
+      }
+    }
+  },
+  "description": null,
+  "eltConnectionUuid": null,
+  "executionMode": "ETL",
+  "folderPath": "",
+  "groups": {
+    "c01fe906-eb62-481b-869f-4ae5de12b466": {
+      "_ui": {
+        "collapsed": false,
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "disabled": false,
+      "label": "Sous-pipeline 1",
+      "next": [],
+      "uuid": "c01fe906-eb62-481b-869f-4ae5de12b466"
+    }
+  },
+  "kind": "flow",
+  "links": {
+    "a19c699b-b0e1-4c14-a8db-4204c44930b2_out-1_919a5f1b-f333-4818-a302-514b1d29696e_in": {
+      "from": [
+        "a19c699b-b0e1-4c14-a8db-4204c44930b2",
+        "out-1"
+      ],
+      "to": [
+        "919a5f1b-f333-4818-a302-514b1d29696e",
+        "in"
+      ]
+    }
+  },
+  "name": "Pipeline_1",
+  "schema": 1,
+  "type": "DATA",
+  "uuid": "c3a98802-36b6-407b-af3e-01a77776b930"
+}

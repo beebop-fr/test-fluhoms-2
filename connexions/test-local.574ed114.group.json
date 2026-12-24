@@ -1,0 +1,17 @@
+{
+  "connectionType": 10011,
+  "description": "Connexion créée depuis un brick",
+  "folderPath": "",
+  "kind": "connection-group",
+  "name": "test_local",
+  "parameters": [
+    {
+      "dataType": "string",
+      "description": null,
+      "name": "base_path",
+      "secret": false
+    }
+  ],
+  "schema": 1,
+  "uuid": "574ed114-8925-4e36-8bc7-e82045c44212"
+}
